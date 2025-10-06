@@ -1,29 +1,45 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-# Movie-App
-A simple React-based web application that allows users to browse through popular movies, add them to a watchlist, and view details.   This project uses React,  Axios, and The Movie Database (TMDB) API.
-=======
-# React + Vite
+<b>Movie-App | React.js | Axios | Tailwind CSS</b>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based web application that allows users to explore popular movies, manage a personal watchlist, and view detailed information about each movie.  This project uses React,  Axios, and The Movie Database (TMDB) API.
 
-Currently, two official plugins are available:
+<b>Technology Stack</b>: 
+Frontend: React, React Hooks, Context API
+API Calls: Axios
+Styling: Tailwind CSS 
+Version Control: Git & GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<b>How To Setup Application:-</b>
 
-## Expanding the ESLint configuration
+<b>1. Clone the Repository<br/></b>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> eb83a50 (First commit)
-=======
-# Movie-App
->>>>>>> 4c2f4179045f88f86736c026878ff2d6fd3f7014
-=======
-# Movie-App
->>>>>>> 4c2f4179045f88f86736c026878ff2d6fd3f7014
+Clone the project repository to your local machine:
+<br/>
+
+<b>git clone <repository_url><br/></b>
+
+<b>cd <project_directory></b>
+<br/>
+<br/>
+
+<b>2. Install Frontend Dependencies</b>
+Navigate to the frontend directory and install the necessary dependencies:<br/>
+</b>
+
+<b>npm install</b>
+<br/>
+<br/>
+
+<b>3. Create a .env file in the root with your TMDB API key: </b>
+<br/>
+
+<b>REACT_APP_TMDB_API_KEY=your_api_key_here </b>
+<br/>
+<br/>
+
+<b>4. Start the development server:</b>
+<br/>
+<b>npm start </b>
+<br/>
+<br/>
