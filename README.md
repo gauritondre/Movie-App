@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Movie-App
 A simple React-based web application that allows users to browse through popular movies, add them to a watchlist, and view details.   This project uses React,  Axios, and The Movie Database (TMDB) API.
 =======
@@ -20,6 +21,9 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 >>>>>>> eb83a50 (First commit)
+=======
+# Movie-App
+>>>>>>> 4c2f4179045f88f86736c026878ff2d6fd3f7014
 =======
 # Movie-App
 >>>>>>> 4c2f4179045f88f86736c026878ff2d6fd3f7014
